@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marco Aziz | Networking, Linux, Security</title>
+<meta name="description" content="Marco Aziz, IT student at NJIT graduating May 2027. Networking, Linux and cybersecurity.">
+<meta name="theme-color" content="#02050d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2302050d'/%3E%3Cpath d='M6 9l8 7-8 7M17 24h9' fill='none' stroke='%232b8cff' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a class="home" href="#top">Marco Aziz</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a class="button" href="https://www.linkedin.com/in/marcogaziz/">LinkedIn</a>
+  </div>
+</nav>
+
+<header class="hero wrap">
+  <svg class="nodes" viewBox="0 0 600 700" aria-hidden="true">
+    <path d="M40 330 150 250 330 130 470 60M150 250 60 120 330 130M150 250 340 320 230 560 90 510 40 330M340 320 480 260 330 130M90 510 150 250M230 560 390 620 340 320M480 260 540 390 390 620"/>
+    <g><circle cx="40" cy="330" r="5"/><circle cx="150" cy="250" r="8"/><circle cx="60" cy="120" r="4"/><circle cx="330" cy="130" r="6"/><circle cx="470" cy="60" r="4"/><circle cx="340" cy="320" r="6"/><circle cx="230" cy="560" r="7"/><circle cx="90" cy="510" r="5"/><circle cx="480" cy="260" r="5"/><circle cx="390" cy="620" r="4"/><circle cx="540" cy="390" r="4"/></g>
+  </svg>
+
+  <div class="intro" id="about">
+    <img src="marco.jpg" width="400" height="400" alt="Marco Aziz, smiling in a dark suit and patterned tie">
+    <h1>Marco <span>Aziz</span></h1>
+    <p class="role">IT student at NJIT, graduating May 2027</p>
+    <p class="pitch">I keep a multi-building network at 99% uptime, catch bugs in NJ Treasury software, and practice breaking into lab machines with Kali Linux.</p>
+    <p>Open to internships and full-time roles.</p>
+    <p class="links">
+      <a class="button" href="https://www.linkedin.com/in/marcogaziz/">LinkedIn</a>
+      <a class="button quiet" href="Marco-Aziz-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="button quiet" href="https://github.com/marcoaziz10">GitHub</a>
+    </p>
+  </div>
+
+  <section class="terminal" aria-label="Interactive terminal">
+    <div class="screen" id="screen">
+      <div id="output" role="log" tabindex="0" aria-label="Terminal output"></div>
+      <form id="prompt">
+        <label for="command">marco@kali<i>:~$</i></label>
+        <input id="command" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="Type a command">
+      </form>
+    </div>
+    <div class="keys" id="keys" aria-label="Run a command">
+      <button type="button">help</button>
+      <button type="button">whoami</button>
+      <button type="button">ls projects</button>
+      <button type="button">nmap marco</button>
+      <button type="button">clear</button>
+    </div>
+  </section>
+</header>
+
+<main id="main">
+  <section id="experience" class="wrap band">
+    <h2>Experience</h2>
+    <div class="window">
+      <div class="cmd"><span>systemctl status experience</span></div>
+      <details class="job" id="church" open>
+        <summary><h3>IT &amp; Media Coordinator</h3></summary>
+        <p class="fact"><b>Where:</b> St. Moses &amp; Anba Abraam Coptic Orthodox Church, Piscataway, NJ</p>
+        <p class="fact"><b>Active:</b> <span><em>active (running)</em> since February 2025</span></p>
+        <ul class="figures">
+          <li><b>10+</b> UniFi access points across multiple buildings</li>
+          <li><b>99%</b> network uptime</li>
+          <li><b>2K+</b> monthly live stream viewers</li>
+        </ul>
+        <ul>
+          <li>Helped design and install the UniFi network, and now administer it: AC Mesh, AC Pro and U6+ access points.</li>
+          <li>Run separate networks for infrastructure, guests and the mini PCs behind each TV, so every screen can be controlled on its own.</li>
+          <li>Run 1080p live production with OBS Studio and hardware encoders.</li>
+          <li>Configure and troubleshoot networked cameras, audio mixers and wireless systems.</li>
+          <li>Grew average content views about 6x, from 40–50K to more than 280K.</li>
+        </ul>
+      </details>
+      <details class="job" id="treasury" open>
+        <summary><h3>IT Risk Management Intern</h3></summary>
+        <p class="fact"><b>Where:</b> NJ Department of the Treasury, Division of Risk Management, Trenton, NJ</p>
+        <p class="fact"><b>Active:</b> <span><em>active (running)</em> since June 2026</span></p>
+        <ul>
+          <li>Run user acceptance testing on the Risk Claims Management System, checking behavior against its logic specifications.</li>
+          <li>Wrote additional test scenarios that uncovered validation errors and conditional field logic bugs.</li>
+          <li>Mapped system alerts and tasks across each stage of the workers’ compensation claims lifecycle.</li>
+          <li>Designed Salesforce workflow logic for claim intake and defined the requirements for developers.</li>
+        </ul>
+      </details>
+      <div class="status"><span>[experience]</span><span>2 active, 0 failed</span></div>
+    </div>
+  </section>
+
+  <section id="projects" class="field">
+    <div class="wrap band">
+      <h2>Projects</h2>
+      <div class="window browser">
+        <div class="files" id="files"></div>
+        <div class="panes" id="panes">
+          <article id="mesh" data-about="Self-rerouting wireless network">
+            <div class="cmd"><span>cat projects/mesh.txt</span></div>
+          <h3>Hardware-independent mesh network</h3>
+          <p class="stack">Python, Arduino, Raspberry Pi, ESP32, DHCP. Spring 2026</p>
+          <p>A decentralized network linking ESP32 microcontrollers and PCs over a wireless LAN, built by a team of three.</p>
+          <ul>
+            <li>Designed the network topology.</li>
+            <li>Configured DHCP on the router to address every node.</li>
+            <li>Tested rerouting through intermediary nodes when a link failed.</li>
+            <li>Contributed to a three-node system communicating over HTTP.</li>
+          </ul>
+        <figure>
+          <div class="map" id="map"><svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+          <figcaption><span id="route" role="status"></span> Select an ESP32 to take it offline. Simplified illustration, not the project’s exact layout.</figcaption>
+        </figure>
+      </article>
+          <article id="mobile-moallem" data-about="Live site for learning Coptic hymns">
+            <div class="cmd"><span>cat projects/mobile-moallem.txt</span></div>
+          <h3>Mobile Moallem</h3>
+          <p class="stack">Cloudflare, GitHub, CI/CD. Fall 2026</p>
+          <p>A live site for learning Coptic hymns, built with a team. I moved it to Cloudflare with automatic deployment from GitHub, set up a staging site for testing changes, and secured editor access with one-time-code sign-in.</p>
+          <p><a href="https://mobilemoallem.com/">View site</a></p>
+        </article>
+          <article id="pentest-labs" data-about="Guided attacks on lab machines">
+            <div class="cmd"><span>cat projects/pentest-labs.txt</span></div>
+          <h3>Penetration testing labs</h3>
+          <p class="stack">Kali Linux, Nmap, Metasploit</p>
+          <p>Guided labs against Linux and Windows target VMs: scanning for open ports and services, then practicing exploitation, privilege escalation and password cracking.</p>
+        </article>
+          <article id="phishing-lab" data-about="Mock login page for training">
+            <div class="cmd"><span>cat projects/phishing-lab.txt</span></div>
+          <h3>Phishing simulation lab</h3>
+          <p class="stack">Ubuntu, virtual machine. Fall 2023</p>
+          <p>A controlled lab on an Ubuntu VM. A mock Google login page captured made-up test credentials to show how phishing works, for security awareness training.</p>
+        </article>
+          <article id="java-game" data-about="Multiplayer game over a network">
+            <div class="cmd"><span>cat projects/java-game.txt</span></div>
+          <h3>Multiplayer Rock-Paper-Scissors</h3>
+          <p class="stack">Java, sockets, Swing. Spring 2025</p>
+          <p>A client-server game built on Java sockets, with lizard and spock added, timed rounds, scoring and a Swing interface.</p>
+          <p><a href="https://github.com/marcoaziz10/mga46-IT114-006/tree/milestone3-final">View code</a></p>
+        </article>
+          <article id="car-rental" data-about="Booking system for a rental company">
+            <div class="cmd"><span>cat projects/car-rental.txt</span></div>
+          <h3>Car rental database</h3>
+          <p class="stack">MySQL, PHP, JavaScript. Spring 2025</p>
+          <p>A booking system for vehicles, customers and reservations, with real-time booking validation, inventory management and SQL injection prevention.</p>
+        </article>
+          <article id="kithouse" data-about="Demo soccer jersey store">
+            <div class="cmd"><span>cat projects/kithouse.txt</span></div>
+          <h3>KitHouse</h3>
+          <p class="stack">HTML, CSS. Fall 2026</p>
+          <p>A multi-page demo storefront for soccer jerseys, hosted on GitHub Pages.</p>
+          <p><a href="https://marcoaziz10.github.io/KitHouse/">View site</a> <a href="https://github.com/marcoaziz10/KitHouse">View code</a></p>
+        </article>
+        </div>
+        <div class="status"><span>[projects]</span><span>Pick a file to open</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap band">
+    <h2>Skills and education</h2>
+    <div class="window split">
+      <div id="skills">
+        <div class="cmd"><span>cat skills.txt</span></div>
+        <h3>Networking and Systems</h3>
+        <ul class="tags"><li>UniFi</li><li>DHCP</li><li>Wi-Fi Configuration</li><li>Linux</li><li>Ubuntu</li><li>Kali Linux</li><li>Windows</li><li>VirtualBox</li><li>Bash</li></ul>
+        <h3>Security</h3>
+        <ul class="tags"><li>Nmap</li><li>Metasploit</li><li>Packet Tracer</li><li>Network Monitoring</li><li>Phishing Simulation</li><li>SQL Injection Prevention</li></ul>
+        <h3>Programming and Web</h3>
+        <ul class="tags"><li>Python</li><li>Java</li><li>JavaScript</li><li>PHP</li><li>MySQL</li><li>HTML</li><li>CSS</li><li>Cloudflare</li></ul>
+        <h3>Working With Teams</h3>
+        <ul class="tags"><li>User Acceptance Testing</li><li>IT Support</li><li>Technical Writing</li><li>Generative AI</li></ul>
+        <div class="found" id="found" role="status">Select an underlined skill to see where I used it.</div>
+      </div>
+      <div id="education">
+        <div class="cmd"><span>cat education.txt</span></div>
+        <h3>New Jersey Institute of Technology</h3>
+        <p>B.S. in Information Technology, May 2027</p>
+        <p>GPA 3.7. Dean’s List for four semesters, Fall 2024 to Spring 2026.</p>
+        <h3>Coursework</h3>
+        <p>Computer Networks, Wireless Networks, Linux System Administration, Computer Systems Security, Database Management, Digital Crime</p>
+        <h3>Certifications</h3>
+        <p>TryHackMe Pre-Security Learning Path</p>
+        <p>Google AI Professional Certificate</p>
+      </div>
+      <div class="status"><span>[skills]</span><span>marco@kali</span></div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap band">
+    <h2>Hiring for networking, Linux or security?</h2>
+    <p>Message me on LinkedIn. I’m based in New Jersey.</p>
+    <p class="links">
+      <a class="button" href="https://www.linkedin.com/in/marcogaziz/">LinkedIn</a>
+      <a class="button quiet" href="Marco-Aziz-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="button quiet" href="https://github.com/marcoaziz10">GitHub</a>
+    </p>
+    <svg class="tux" viewBox="0 0 220 260" aria-hidden="true">
+      <path d="M110 12C76 12 66 40 68 72c2 30-12 42-24 70-10 24-12 48-6 66M110 12c34 0 44 28 42 60-2 30 12 42 24 70 10 24 12 48 6 66M82 92c-6 28-26 50-24 86 1 26 24 44 52 44s51-18 52-44c2-36-18-58-24-86"/>
+      <path d="M40 196c-10 0-10 12-20 18-12 6-8 14-6 20 2 8 14 8 28 12 16 5 32 4 34-8 2-14-22-42-36-42ZM180 196c10 0 10 12 20 18 12 6 8 14 6 20-2 8-14 8-28 12-16 5-32 4-34-8-2-14 22-42 36-42Z"/>
+      <ellipse cx="95" cy="58" rx="10" ry="14"/><ellipse cx="125" cy="58" rx="10" ry="14"/><circle cx="98" cy="61" r="3"/><circle cx="122" cy="61" r="3"/>
+      <path d="M82 82c10-12 18-14 28-14s18 2 28 14c-10 12-18 18-28 18s-18-6-28-18Zm0 0c18 8 38 8 56 0"/>
+    </svg>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
